@@ -8,6 +8,8 @@ deps:
 
 lint:
 	ansible-lint ansible/playbooks/*/*.yaml
+	actionlint -shellcheck= .github/workflows/*.yaml
+	mdl README.md
 
 create: create-packer-aem create-aem-aws-stack-builder
 
